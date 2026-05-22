@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+
+  nginx:
+    image: nginx:latest
+    container_name: nginx_proxy
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+    depends_on:
+      - face-auth-app
+    networks:
+      - face_auth_network
+    restart: always
+
+  mysql:
+    image: mysql:8.0
+    container_name: mysql_container
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: epos_face
+      MYSQL_ROOT_HOST: "%"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - face_auth_network
+
+  face-auth-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: face_auth_docker
+    expose:
+      - "5000"
+    environment:
+      FLASK_ENV: production
+      PYTHONUNBUFFERED: 1
+      DB_HOST: mysql
+      DB_USER: root
+      DB_PASSWORD: root
+      DB_NAME: epos_face
+    depends_on:
+      - mysql
+    restart: always
+    networks:
+      - face_auth_network
+
+volumes:
+  mysql_data:
+
+networks:
+  face_auth_network:
+    driver: bridge

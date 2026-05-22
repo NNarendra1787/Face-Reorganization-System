@@ -1,0 +1,82 @@
+# ==============================
+# Python Cache
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+
+
+# ================================
+# Virtual Environments (IGNORE)
+# ================================
+venv/
+venv_faceid/
+.env
+
+
+# ================================
+# VS Code Setting
+# ================================
+.vscode/
+
+
+# ===============================
+# Local Database (IGNORE)
+# ===============================
+database/
+*.db
+*.sqlite3
+
+
+# ================================
+# AI Models (keep Local)
+# ===============================
+# models/
+# *.tflite
+# *.pth
+
+# ===============================
+# Logs / TEMP
+# ===============================
+*.log
+temp/
+catch/
+
+# ===============================
+# Personal Working Files txt
+# ===============================
+Working.txt
+MainWorking.txt
+GitLabs.txt
+sending.txt
+head_pose_liveness.py
+Narendra.py
+ReRequirements.txt
+anti_spoof.py
+RandomCheck.txt
+
+docker-compose.yml
+
+*.txt
+
+
+# But allow README
+!README.md
+
+# ===============================
+# OS Junk
+# ===============================
+.DS_Store
+Thumbs.db
+
+
+models/arcface.onnx
+models/*.pth
+models/*.h5
+
+*.dll
+*.pyd
+*.so
+
+
+# !models/arcface.onnx

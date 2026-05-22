@@ -1,0 +1,102 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Face Authentication</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='face-scan.png') }}">
+
+</head>
+<body>
+    <div id="toaster" class="toaster"></div>
+    
+    <div class="container">
+        <h1>🔓 Face Login</h1>
+        <p class="subtitle">Camera will start automatically</p>
+
+        <div id="noUsersWarning" class="no-users-warning" style="display: none;">
+            <strong>⚠️ No users registered</strong><br>
+            Please <a href="/register" style="color: #f5576c; font-weight: bold;">register first</a>
+        </div>
+
+        <div id="loginContainer">
+            <div class="info-box">📋 Look at camera → Blink naturally → Wait for match</div>
+            
+            <div id="cameraContainer">
+                <video id="video" autoplay playsinline muted></video>
+            </div>
+            
+            <div class="spinner" id="spinner"></div>
+            <div class="status-text" id="statusText">Initializing camera...</div>
+            
+            <div id="faceIdDisplay" class="face-id-display">
+                <div class="face-id-label">Logged in as:</div>
+                <div class="face-id-value" id="faceIdValue"></div>
+            </div> -->
+            
+            <!-- <div id="buttonGroup" class="button-group" style="display: none;">
+                <button id="retryBtn" class="btn btn-secondary" onclick="retryLogin()">🔄 Try Again</button>
+                <button id="cancelBtn" class="btn btn-danger" onclick="cancelLogin()">🛑 Cancel</button>
+            </div> -->
+        <!-- </div> -->
+
+        <!-- <div class="links"><p>No account? <a href="/register">Register →</a></p></div> -->
+    <!-- </div>
+
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Face Authentication</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+    <link rel="icon" href="{{ url_for('static', filename='face-scan.png') }}">
+
+</head>
+<body>
+    <div id="toaster" class="toaster"></div>
+    
+    <div class="container">
+        <h1>🔓 Face Login</h1>
+        <p class="subtitle">Camera will start automatically</p>
+
+        <div id="noUsersWarning" class="no-users-warning" style="display: none;">
+            <strong>⚠️ No users registered</strong><br>
+            Please <a href="/register" style="color: #f5576c; font-weight: bold;">register first</a>
+        </div>
+
+        <div id="loginContainer">
+            <div class="info-box">📋 Look at camera → Blink naturally → Wait for match</div>
+            
+            <div id="cameraContainer">
+                <video id="video" autoplay playsinline muted></video>
+            </div>
+            
+            <div class="spinner" id="spinner"></div>
+            <div class="status-text" id="statusText">Initializing camera...</div>
+            
+            <div id="faceIdDisplay" class="face-id-display">
+                <div class="face-id-label">Logged in as:</div>
+                <div class="face-id-value" id="faceIdValue"></div>
+            </div>
+            
+            <!-- <div id="buttonGroup" class="button-group" style="display: none;">
+                <button id="retryBtn" class="btn btn-secondary" onclick="retryLogin()">🔄 Try Again</button>
+                <button id="cancelBtn" class="btn btn-danger" onclick="cancelLogin()">🛑 Cancel</button>
+            </div> -->
+        </div>
+
+        <!-- <div class="links"><p>No account? <a href="/register">Register →</a></p></div> -->
+    </div>
+
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+
+</body>
+</html>
